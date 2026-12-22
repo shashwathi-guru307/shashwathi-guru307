@@ -1,17 +1,17 @@
 <div align="center">
 
-![SHASHWATHI B](assets/sky-name-v9.svg)
+![SHASHWATHI B](assets/sky-name-v10.svg)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Learning+Java+and+building+with+AI+technology;Java+%C2%B7+AI+Technology+%C2%B7+Web+Development)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=26&pause=1000&color=C4B5FD&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Learning+Java+and+building+with+AI+technology;Java+%C2%B7+AI+Technology+%C2%B7+Web+Development)
 
 <br>
 
-![B.Tech IT](https://img.shields.io/badge/B.Tech-Information%20Technology-ff8fab?style=for-the-badge&labelColor=111111)
-![College](https://img.shields.io/badge/Kamaraj%20College%20of%20Engineering%20and%20Technology-2024--2028-ff8fab?style=for-the-badge&labelColor=111111)
-![Location](https://img.shields.io/badge/India-%E2%9D%A4%EF%B8%8F-ff8fab?style=for-the-badge&labelColor=111111)
+![B.Tech IT](https://img.shields.io/badge/B.Tech-Information%20Technology-2a1b4a?style=flat-square&labelColor=000000)
+![College](https://img.shields.io/badge/Kamaraj%20College%20of%20Engineering%20and%20Technology-2024--2028-2a1b4a?style=flat-square&labelColor=000000)
+![Location](https://img.shields.io/badge/India-%E2%9D%A4%EF%B8%8F-2a1b4a?style=flat-square&labelColor=000000)
 
-![Profile Views](https://komarev.com/ghpvc/?username=shashwathi-guru307&color=ff8fab&style=flat-square&label=profile+views)
-![Followers](https://img.shields.io/github/followers/shashwathi-guru307?color=ff8fab&style=flat-square&label=followers&labelColor=111111)
+![Profile Views](https://komarev.com/ghpvc/?username=shashwathi-guru307&color=8b5cf6&style=flat-square&label=profile+views)
+![Followers](https://img.shields.io/github/followers/shashwathi-guru307?color=8b5cf6&style=flat-square&label=followers&labelColor=000000)
 
 </div>
 
@@ -19,7 +19,7 @@
 
 <div align="center">
 
-![ABOUT ME](assets/sky-about-v9.svg)
+![ABOUT ME](assets/sky-about-v10.svg)
 
 </div>
 
@@ -35,7 +35,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![INTERNSHIP EXPERIENCE](assets/sky-experience-v9.svg)
+![INTERNSHIP EXPERIENCE](assets/sky-experience-v10.svg)
 
 </div>
 
@@ -56,7 +56,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![FEATURED PROJECTS](assets/sky-projects-v9.svg)
+![FEATURED PROJECTS](assets/sky-projects-v10.svg)
 
 </div>
 
@@ -74,7 +74,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![TECH STACK](assets/sky-stack-v9.svg)
+![TECH STACK](assets/sky-stack-v10.svg)
 
 **Languages**
 
@@ -94,7 +94,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![EDUCATION](assets/sky-education-v9.svg)
+![EDUCATION](assets/sky-education-v10.svg)
 
 </div>
 
@@ -109,7 +109,7 @@ CGPA: **8.0/10** (till 4th semester)
 
 <div align="center">
 
-![CERTIFICATIONS](assets/sky-certifications-v9.svg)
+![CERTIFICATIONS](assets/sky-certifications-v10.svg)
 
 </div>
 
@@ -130,11 +130,11 @@ CGPA: **8.0/10** (till 4th semester)
 
 <div align="center">
 
-![GITHUB STATS](assets/sky-stats-v9.svg)
+![GITHUB STATS](assets/sky-stats-v10.svg)
 
-![Stats](https://github-readme-stats.vercel.app/api?username=shashwathi-guru307&show_icons=true&theme=dark&hide_border=true&title_color=38bdf8&icon_color=ff8fab&text_color=ffffff&bg_color=07111f)
+![Stats](https://github-readme-stats.vercel.app/api?username=shashwathi-guru307&show_icons=true&theme=dark&hide_border=true&title_color=38bdf8&icon_color=a78bfa&text_color=ffffff&bg_color=07111f)
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=shashwathi-guru307&theme=dark&hide_border=true&background=07111f&ring=38bdf8&fire=ff8fab&currStreakLabel=ff8fab)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=shashwathi-guru307&theme=dark&hide_border=true&background=07111f&ring=38bdf8&fire=a78bfa&currStreakLabel=a78bfa)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shashwathi-guru307/shashwathi-guru307/output/github-contribution-grid-snake-dark.svg">
@@ -150,11 +150,11 @@ CGPA: **8.0/10** (till 4th semester)
 
 <div align="center">
 
-![LET'S CONNECT](assets/sky-connect-v9.svg)
+![LET'S CONNECT](assets/sky-connect-v10.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shashwathi--balaguru-ff8fab?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111)](https://www.linkedin.com/in/shashwathi-balaguru)
-[![Email](https://img.shields.io/badge/Email-shashwathibalaguru%40gmail.com-ff8fab?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111)](mailto:shashwathibalaguru@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-shashwathi--guru307-ff8fab?style=for-the-badge&logo=github&logoColor=white&labelColor=111111)](https://github.com/shashwathi-guru307)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shashwathi--balaguru-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000)](https://www.linkedin.com/in/shashwathi-balaguru)
+[![Email](https://img.shields.io/badge/Email-shashwathibalaguru%40gmail.com-a78bfa?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:shashwathibalaguru@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-shashwathi--guru307-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/shashwathi-guru307)
 
 <br>
 
