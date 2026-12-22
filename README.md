@@ -13,6 +13,8 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=shashwathi-guru307&color=8b5cf6&style=flat-square&label=profile+views)
 ![Followers](https://img.shields.io/github/followers/shashwathi-guru307?color=8b5cf6&style=flat-square&label=followers&labelColor=000000)
 
+*B.Tech Information Technology student at Kamaraj College of Engineering and Technology (2024–2028), learning Java and building responsive web applications and AI-powered projects — with internship experience in web development at Alpharive and AI at RECCSAR, and a passion for turning real-world problems into working products.*
+
 </div>
 
 ---
