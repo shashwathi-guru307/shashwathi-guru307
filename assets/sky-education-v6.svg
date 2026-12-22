@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120">
+<defs>
+<linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="60%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#ffb3c6"/></linearGradient>
+<filter id="glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="120" rx="14" fill="#050d18"/>
+<circle cx="601" cy="45" r="2.5" fill="#bae6fd" opacity="0.35"/><circle cx="768" cy="61" r="3" fill="#ffb3c6" opacity="0.35"/><circle cx="154" cy="97" r="2.5" fill="#ffb3c6" opacity="0.85"/><circle cx="702" cy="8" r="2" fill="#ffb3c6" opacity="0.35"/><circle cx="647" cy="41" r="1.5" fill="#38bdf8" opacity="0.35"/><circle cx="863" cy="14" r="1.5" fill="#ffb3c6" opacity="0.85"/><circle cx="41" cy="54" r="3" fill="#38bdf8" opacity="0.85"/><circle cx="590" cy="104" r="2" fill="#ffb3c6" opacity="0.85"/><circle cx="686" cy="37" r="2" fill="#ffb3c6" opacity="0.55"/><circle cx="63" cy="43" r="3" fill="#ffb3c6" opacity="0.85"/><circle cx="379" cy="31" r="2" fill="#ffb3c6" opacity="0.85"/><circle cx="706" cy="105" r="3" fill="#ffb3c6" opacity="0.55"/><circle cx="750" cy="112" r="3" fill="#ffb3c6" opacity="0.85"/><circle cx="778" cy="93" r="1.5" fill="#bae6fd" opacity="0.35"/><circle cx="71" cy="102" r="1.5" fill="#bae6fd" opacity="0.55"/><circle cx="564" cy="92" r="2" fill="#bae6fd" opacity="0.85"/><circle cx="673" cy="43" r="1.5" fill="#ffb3c6" opacity="0.35"/><circle cx="688" cy="44" r="1.5" fill="#bae6fd" opacity="0.85"/><circle cx="741" cy="72" r="2" fill="#bae6fd" opacity="0.35"/><circle cx="90" cy="73" r="2.5" fill="#bae6fd" opacity="0.85"/><circle cx="690" cy="111" r="1.5" fill="#38bdf8" opacity="0.85"/><circle cx="214" cy="75" r="2.5" fill="#bae6fd" opacity="0.55"/><circle cx="576" cy="43" r="2.5" fill="#ffb3c6" opacity="0.85"/><circle cx="136" cy="27" r="3" fill="#bae6fd" opacity="0.35"/><circle cx="758" cy="91" r="2" fill="#bae6fd" opacity="0.55"/><circle cx="722" cy="89" r="3" fill="#38bdf8" opacity="0.35"/><circle cx="91" cy="75" r="2.5" fill="#ffb3c6" opacity="0.35"/><circle cx="41" cy="108" r="2.5" fill="#bae6fd" opacity="0.55"/>
+<g stroke="url(#grad)" stroke-linecap="round" filter="url(#glow)">
+<line x1="345" y1="20" x2="555" y2="20" stroke-width="3"/>
+<line x1="345" y1="28" x2="555" y2="28" stroke-width="2"/>
+<line x1="210" y1="68" x2="283" y2="68" stroke-width="3"/>
+<line x1="210" y1="76" x2="283" y2="76" stroke-width="2"/>
+<line x1="617" y1="68" x2="690" y2="68" stroke-width="3"/>
+<line x1="617" y1="76" x2="690" y2="76" stroke-width="2"/>
+</g>
+<text x="450" y="88" text-anchor="middle" font-family="'Playfair Display',Georgia,'Times New Roman',serif" font-size="52" font-weight="700" letter-spacing="3" fill="#071826" stroke="url(#grad)" stroke-width="1.7" filter="url(#glow)">EDUCATION</text>
+</svg>

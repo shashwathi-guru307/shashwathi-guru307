@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120">
+<defs>
+<linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="60%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#ffb3c6"/></linearGradient>
+<filter id="glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="120" rx="14" fill="#050d18"/>
+<circle cx="731" cy="21" r="2.5" fill="#bae6fd" opacity="0.55"/><circle cx="799" cy="77" r="3" fill="#38bdf8" opacity="0.85"/><circle cx="194" cy="89" r="2.5" fill="#bae6fd" opacity="0.55"/><circle cx="702" cy="17" r="1.5" fill="#38bdf8" opacity="0.55"/><circle cx="489" cy="36" r="2.5" fill="#38bdf8" opacity="0.55"/><circle cx="61" cy="30" r="1.5" fill="#bae6fd" opacity="0.55"/><circle cx="506" cy="98" r="2.5" fill="#38bdf8" opacity="0.55"/><circle cx="762" cy="31" r="1.5" fill="#38bdf8" opacity="0.55"/><circle cx="489" cy="102" r="2.5" fill="#38bdf8" opacity="0.85"/><circle cx="394" cy="34" r="2" fill="#38bdf8" opacity="0.35"/><circle cx="307" cy="94" r="3" fill="#ffb3c6" opacity="0.55"/><circle cx="637" cy="39" r="1.5" fill="#38bdf8" opacity="0.85"/><circle cx="438" cy="109" r="1.5" fill="#ffb3c6" opacity="0.35"/><circle cx="376" cy="48" r="3" fill="#bae6fd" opacity="0.85"/><circle cx="588" cy="69" r="2.5" fill="#38bdf8" opacity="0.85"/><circle cx="867" cy="76" r="2.5" fill="#bae6fd" opacity="0.35"/><circle cx="82" cy="94" r="2.5" fill="#ffb3c6" opacity="0.55"/><circle cx="737" cy="28" r="3" fill="#bae6fd" opacity="0.35"/><circle cx="524" cy="25" r="2" fill="#ffb3c6" opacity="0.55"/><circle cx="487" cy="105" r="2.5" fill="#38bdf8" opacity="0.85"/><circle cx="706" cy="17" r="2.5" fill="#bae6fd" opacity="0.85"/><circle cx="450" cy="61" r="3" fill="#38bdf8" opacity="0.55"/><circle cx="508" cy="50" r="2" fill="#38bdf8" opacity="0.35"/><circle cx="617" cy="49" r="2" fill="#ffb3c6" opacity="0.85"/><circle cx="265" cy="13" r="1.5" fill="#ffb3c6" opacity="0.35"/><circle cx="813" cy="25" r="1.5" fill="#bae6fd" opacity="0.35"/><circle cx="349" cy="73" r="2.5" fill="#ffb3c6" opacity="0.35"/><circle cx="557" cy="69" r="2" fill="#bae6fd" opacity="0.35"/>
+<g stroke="url(#grad)" stroke-linecap="round" filter="url(#glow)">
+<line x1="282" y1="20" x2="618" y2="20" stroke-width="3"/>
+<line x1="282" y1="28" x2="618" y2="28" stroke-width="2"/>
+<line x1="147" y1="68" x2="220" y2="68" stroke-width="3"/>
+<line x1="147" y1="76" x2="220" y2="76" stroke-width="2"/>
+<line x1="680" y1="68" x2="753" y2="68" stroke-width="3"/>
+<line x1="680" y1="76" x2="753" y2="76" stroke-width="2"/>
+</g>
+<text x="450" y="88" text-anchor="middle" font-family="'Playfair Display',Georgia,'Times New Roman',serif" font-size="56" font-weight="700" letter-spacing="3" fill="#071826" stroke="url(#grad)" stroke-width="1.7" filter="url(#glow)">SHASHWATHI B</text>
+</svg>
