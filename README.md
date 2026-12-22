@@ -1,14 +1,17 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:ffe5ec,50:ffc2d1,100:ff8fab&height=220&section=header&text=SHASHWATHI&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=welcome%20to%20my%20little%20corner%20of%20github%20%F0%9F%8E%80&descAlignY=58&descSize=18)
+![SHASHWATHI B](assets/name.svg)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&pause=1000&color=FF5D8F&center=true&vCenter=true&width=650&lines=building+soft%2C+pretty+things+for+the+web+%E2%9C%A8;learning+something+new+every+day+%F0%9F%8C%B8;dreamer+%C2%B7+creator+%C2%B7+developer+%F0%9F%A4%8D)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF3131&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Turning+real-world+problems+into+working+products;Web+%C2%B7+AI+%C2%B7+Flutter+%C2%B7+Python)
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=shashwathi-guru307&color=ff8fab&style=flat-square&label=profile+views)
-![Followers](https://img.shields.io/github/followers/shashwathi-guru307?color=ff8fab&style=flat-square&label=followers)
-![Location](https://img.shields.io/badge/India-%F0%9F%8C%B8-ffc2d1?style=flat-square)
+![B.Tech IT](https://img.shields.io/badge/B.Tech-Information%20Technology-ff3131?style=for-the-badge&labelColor=111111)
+![College](https://img.shields.io/badge/Kamaraj%20College%20of%20Engineering%20and%20Technology-2024--2028-ff3131?style=for-the-badge&labelColor=111111)
+![Location](https://img.shields.io/badge/India-%E2%9D%A4%EF%B8%8F-ff3131?style=for-the-badge&labelColor=111111)
+
+![Profile Views](https://komarev.com/ghpvc/?username=shashwathi-guru307&color=ff3131&style=flat-square&label=profile+views)
+![Followers](https://img.shields.io/github/followers/shashwathi-guru307?color=ff3131&style=flat-square&label=followers&labelColor=111111)
 
 </div>
 
@@ -16,32 +19,52 @@
 
 <div align="center">
 
-## 💗 about me 💗
+![ABOUT ME](assets/about.svg)
 
 </div>
 
-> *Some code doesn't just work — it has a mood.* ☁️🌙
+Dedicated **Information Technology student** with practical exposure through internships and academic projects. Recognized for an analytical approach, adaptability, and a strong commitment to continuous learning.
 
-Hi, I'm **Shashwathi** 🎀  
-I'm a developer from India who loves building soft, aesthetic, and useful things — from web apps and AI assistants to little tools that make everyday life easier.
-
-- 💖 Currently exploring: web development, AI, and data
-- ☁️ I build with Python, JavaScript, TypeScript, and Flutter
-- ✨ Interested in: pretty interfaces, smart assistants, and real-world problem solving
-- 💌 Open to learning, collaborations, and new ideas
+- ❤️ Currently exploring **web development, AI, and Python**
+- ❤️ Building responsive, user-centric applications with real-world features
+- ❤️ Interested in collaborative development teams and innovative solutions
+- ❤️ HCL Campus Ambassador
 
 ---
 
 <div align="center">
 
-## 🧸 featured projects 🧸
+![INTERNSHIP EXPERIENCE](assets/experience.svg)
+
+</div>
+
+### Web Development Intern — Alpharive Pvt Ltd, Madurai
+*December 2025*
+
+- Contributed to responsive web applications and real-world features, enhancing functionality and user experience.
+- Collaborated on frontend and backend integration to deliver seamless, efficient, and user-centric applications.
+
+### AI and Python Intern — RECCSAR Pvt Ltd, Madurai
+*May 2026 – June 2026*
+
+- Supported AI and Python development tasks through data analysis and documentation.
+- Assisted in Python-based data processing and analysis.
+- Collaborated with cross-functional teams to streamline communication processes.
+
+---
+
+<div align="center">
+
+![FEATURED PROJECTS](assets/projects.svg)
 
 </div>
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | [**Daily Prep PWA**](https://github.com/shashwathi-guru307/daily-prep-pwa) | Installable 84-day TCS NQT & HCL prep planner with daily score, weekly progress, charts, Google sign-in and cloud saving | PWA · Firebase |
-| [**Expense Tracker**](https://github.com/shashwathi-guru307/Expense-Tracker) | Personal finance app to manage income and expenses with real-time sync | Flutter · Firebase |
+| [**Expense Tracker**](https://github.com/shashwathi-guru307/Expense-Tracker) | Budget and transaction tracking app with real-time sync and secure login | Flutter · Firebase |
+| [**Student Management System**](https://github.com/shashwathi-guru307/Student-Management-System-) | Full-stack student records app with profile creation, updates, search and CRUD operations | Full-stack · Database |
+| [**Infosys Financial RAG**](https://github.com/shashwathi-guru307/infosys-financial-rag) | Natural-language Q&A over Infosys FY26 financial reports using semantic vector retrieval and an LLM | Streamlit · ChromaDB · LLM |
 | [**Placement Prep AI Assistant**](https://github.com/shashwathi-guru307/placement-prep-ai-assistant) | An AI assistant to help with placement preparation | JavaScript |
 | [**Campus Skill Exchange**](https://github.com/shashwathi-guru307/campus-skill-exchange) | A campus platform for exchanging skills | TypeScript |
 | [**Portfolio**](https://github.com/shashwathi-guru307/portfolio) | My personal portfolio | JavaScript |
@@ -50,23 +73,19 @@ I'm a developer from India who loves building soft, aesthetic, and useful things
 
 <div align="center">
 
-## 🍓 tech stack 🍓
+![TECH STACK](assets/stack.svg)
 
 **Languages**
 
-![Languages](https://skillicons.dev/icons?i=py,js,ts,html,css,php&theme=light)
+![Languages](https://skillicons.dev/icons?i=java,c,php,js,py&theme=dark)
 
-**Frontend & Mobile**
+**Web & Mobile**
 
-![Frontend](https://skillicons.dev/icons?i=react,flutter,tailwind,vite&theme=light)
+![Web](https://skillicons.dev/icons?i=html,css,jquery,react,flutter&theme=dark)
 
-**Backend & Databases**
+**Databases & Tools**
 
-![Backend](https://skillicons.dev/icons?i=flask,firebase,postgres,sqlite&theme=light)
-
-**Tools**
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,vercel,figma&theme=light)
+![Tools](https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,vscode&theme=dark)
 
 </div>
 
@@ -74,13 +93,49 @@ I'm a developer from India who loves building soft, aesthetic, and useful things
 
 <div align="center">
 
-## ☁️ github stats ☁️
+![EDUCATION](assets/education.svg)
 
-![Stats](https://github-readme-stats.vercel.app/api?username=shashwathi-guru307&show_icons=true&theme=rose_pine&hide_border=true&title_color=ff5d8f&icon_color=ff8fab&text_color=6d6875&bg_color=fff0f3)
+</div>
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=shashwathi-guru307&theme=rose-pine&hide_border=true&background=fff0f3&ring=ff8fab&fire=ff5d8f&currStreakLabel=ff5d8f)
+### Kamaraj College of Engineering and Technology
+**Bachelor of Technology in Information Technology** · 2024 – 2028  
+CGPA: **8.0/10** (till 4th semester)
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shashwathi-guru307&layout=compact&theme=rose_pine&hide_border=true&title_color=ff5d8f&text_color=6d6875&bg_color=fff0f3)
+- Government Girls Higher Secondary School — 2024 · 83.5%
+- Amala High School — 2022 · 85.8%
+
+---
+
+<div align="center">
+
+![CERTIFICATIONS](assets/certifications.svg)
+
+</div>
+
+- ❤️ Oracle Cloud Infrastructure – AI Foundations Associate
+- ❤️ MongoDB Developer (5x Certified)
+- ❤️ Cisco Networking Certifications (3x)
+- ❤️ Infosys Springboard Certifications (2x)
+- ❤️ IBM Certification
+
+### Accomplishments
+
+- Selected as an **HCL Campus Ambassador**
+- Submitted a project proposal for the MSME Hackathon
+- Completed the Flutter-X Workshop and Elite-C Workshop
+- Participated in an International Conference
+
+---
+
+<div align="center">
+
+![GITHUB STATS](assets/stats.svg)
+
+![Stats](https://github-readme-stats.vercel.app/api?username=shashwathi-guru307&show_icons=true&theme=dark&hide_border=true&title_color=ff3131&icon_color=ff3131&text_color=ffffff&bg_color=050505)
+
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=shashwathi-guru307&theme=dark&hide_border=true&background=050505&ring=ff3131&fire=ff3131&currStreakLabel=ff3131)
+
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shashwathi-guru307&layout=compact&theme=dark&hide_border=true&title_color=ff3131&text_color=ffffff&bg_color=050505)
 
 </div>
 
@@ -88,14 +143,14 @@ I'm a developer from India who loves building soft, aesthetic, and useful things
 
 <div align="center">
 
-## 💌 let's connect 💌
+![LET'S CONNECT](assets/connect.svg)
 
-[![GitHub](https://img.shields.io/badge/GitHub-shashwathi--guru307-ff8fab?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shashwathi-guru307)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shashwathi--balaguru-ff3131?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111)](https://www.linkedin.com/in/shashwathi-balaguru)
+[![Email](https://img.shields.io/badge/Email-shashwathibalaguru%40gmail.com-ff3131?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111)](mailto:shashwathibalaguru@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-shashwathi--guru307-ff3131?style=for-the-badge&logo=github&logoColor=white&labelColor=111111)](https://github.com/shashwathi-guru307)
 
 <br>
 
-⭐ *Thanks for visiting — if you're building something pretty, let's talk!* ⭐
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:ff8fab,50:ffc2d1,100:ffe5ec&height=120&section=footer)
+❤️ *Thanks for visiting — if you're building something interesting, let's talk!* ❤️
 
 </div>
