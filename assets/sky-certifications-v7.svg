@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120">
+<defs>
+<linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#a78bfa"/><stop offset="60%" stop-color="#ddd6fe"/><stop offset="100%" stop-color="#ffb3c6"/></linearGradient>
+<filter id="glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="900" height="120" rx="14" fill="#050d18"/>
+<circle cx="146" cy="73" r="2" fill="#a78bfa" opacity="0.85"/><circle cx="62" cy="85" r="2.5" fill="#a78bfa" opacity="0.85"/><circle cx="490" cy="108" r="3" fill="#ffb3c6" opacity="0.35"/><circle cx="427" cy="63" r="1.5" fill="#ddd6fe" opacity="0.55"/><circle cx="288" cy="73" r="3" fill="#ffb3c6" opacity="0.55"/><circle cx="89" cy="29" r="3" fill="#ffb3c6" opacity="0.35"/><circle cx="826" cy="88" r="2" fill="#a78bfa" opacity="0.35"/><circle cx="664" cy="21" r="2" fill="#ffb3c6" opacity="0.35"/><circle cx="593" cy="74" r="3" fill="#ffb3c6" opacity="0.55"/><circle cx="440" cy="88" r="2" fill="#ddd6fe" opacity="0.85"/><circle cx="649" cy="56" r="2" fill="#ffb3c6" opacity="0.85"/><circle cx="553" cy="75" r="3" fill="#ffb3c6" opacity="0.85"/><circle cx="255" cy="43" r="2.5" fill="#ddd6fe" opacity="0.55"/><circle cx="158" cy="81" r="2" fill="#ddd6fe" opacity="0.35"/><circle cx="364" cy="93" r="1.5" fill="#ddd6fe" opacity="0.55"/><circle cx="231" cy="30" r="3" fill="#a78bfa" opacity="0.85"/><circle cx="825" cy="83" r="2" fill="#ddd6fe" opacity="0.55"/><circle cx="337" cy="31" r="1.5" fill="#ffb3c6" opacity="0.85"/><circle cx="122" cy="37" r="2" fill="#a78bfa" opacity="0.85"/><circle cx="127" cy="8" r="2.5" fill="#a78bfa" opacity="0.85"/><circle cx="799" cy="110" r="3" fill="#ddd6fe" opacity="0.85"/><circle cx="204" cy="66" r="2" fill="#a78bfa" opacity="0.55"/><circle cx="141" cy="95" r="2" fill="#ffb3c6" opacity="0.55"/><circle cx="365" cy="71" r="2.5" fill="#ddd6fe" opacity="0.85"/><circle cx="579" cy="12" r="3" fill="#a78bfa" opacity="0.85"/><circle cx="120" cy="31" r="2.5" fill="#a78bfa" opacity="0.35"/><circle cx="758" cy="33" r="2.5" fill="#ddd6fe" opacity="0.55"/><circle cx="839" cy="27" r="2.5" fill="#a78bfa" opacity="0.85"/>
+<g stroke="url(#grad)" stroke-linecap="round" filter="url(#glow)">
+<line x1="265" y1="20" x2="635" y2="20" stroke-width="3"/>
+<line x1="265" y1="28" x2="635" y2="28" stroke-width="2"/>
+<line x1="130" y1="68" x2="203" y2="68" stroke-width="3"/>
+<line x1="130" y1="76" x2="203" y2="76" stroke-width="2"/>
+<line x1="697" y1="68" x2="770" y2="68" stroke-width="3"/>
+<line x1="697" y1="76" x2="770" y2="76" stroke-width="2"/>
+</g>
+<text x="450" y="88" text-anchor="middle" font-family="'Playfair Display',Georgia,'Times New Roman',serif" font-size="52" font-weight="700" letter-spacing="3" fill="#071826" stroke="url(#grad)" stroke-width="1.7" filter="url(#glow)">CERTIFICATIONS</text>
+</svg>
