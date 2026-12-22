@@ -16,7 +16,7 @@
 
 <div align="center">
 
-## 🌸 about me 🌸
+## 💗 about me 💗
 
 </div>
 
@@ -25,11 +25,10 @@
 Hi, I'm **Shashwathi** 🎀  
 I'm a developer from India who loves building soft, aesthetic, and useful things — from web apps and AI assistants to little tools that make everyday life easier.
 
-- 🌷 Currently exploring: web development, AI, and data
+- 💖 Currently exploring: web development, AI, and data
 - ☁️ I build with Python, JavaScript, TypeScript, and Flutter
 - ✨ Interested in: pretty interfaces, smart assistants, and real-world problem solving
 - 💌 Open to learning, collaborations, and new ideas
-- 🎀 Also creating dreamy things as **Sha Pinterestyy**
 
 ---
 
@@ -41,10 +40,9 @@ I'm a developer from India who loves building soft, aesthetic, and useful things
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**WelfareX**](https://github.com/shashwathi-guru307/WelfareX) | A platform to help people discover welfare schemes | TypeScript |
+| [**Daily Prep PWA**](https://github.com/shashwathi-guru307/daily-prep-pwa) | Installable 84-day TCS NQT & HCL prep planner with daily score, weekly progress, charts, Google sign-in and cloud saving | PWA · Firebase |
 | [**Expense Tracker**](https://github.com/shashwathi-guru307/Expense-Tracker) | Personal finance app to manage income and expenses with real-time sync | Flutter · Firebase |
 | [**Placement Prep AI Assistant**](https://github.com/shashwathi-guru307/placement-prep-ai-assistant) | An AI assistant to help with placement preparation | JavaScript |
-| [**JARVIS AI Hackathon**](https://github.com/shashwathi-guru307/JARVIS-AI-HACKATHON) | A JARVIS-style AI assistant built for a hackathon | Python |
 | [**Campus Skill Exchange**](https://github.com/shashwathi-guru307/campus-skill-exchange) | A campus platform for exchanging skills | TypeScript |
 | [**Portfolio**](https://github.com/shashwathi-guru307/portfolio) | My personal portfolio | JavaScript |
 
@@ -93,7 +91,6 @@ I'm a developer from India who loves building soft, aesthetic, and useful things
 ## 💌 let's connect 💌
 
 [![GitHub](https://img.shields.io/badge/GitHub-shashwathi--guru307-ff8fab?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shashwathi-guru307)
-[![YouTube](https://img.shields.io/badge/YouTube-Sha%20Pinterestyy-ffc2d1?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Sha.pinterestyy)
 
 <br>
 
