@@ -78,15 +78,15 @@ Dedicated **Information Technology student** with practical exposure through int
 
 **Languages**
 
-![Languages](https://skillicons.dev/icons?i=java,c,php,js&theme=dark)
+![Java](https://img.shields.io/badge/Java-2a1b4a?style=flat-square&logo=openjdk&logoColor=c4b5fd) ![C](https://img.shields.io/badge/C-2a1b4a?style=flat-square&logo=c&logoColor=c4b5fd) ![PHP](https://img.shields.io/badge/PHP-2a1b4a?style=flat-square&logo=php&logoColor=c4b5fd) ![JavaScript](https://img.shields.io/badge/JavaScript-2a1b4a?style=flat-square&logo=javascript&logoColor=c4b5fd)
 
 **Web & Mobile**
 
-![Web](https://skillicons.dev/icons?i=html,css,jquery,react,flutter&theme=dark)
+![HTML5](https://img.shields.io/badge/HTML5-2a1b4a?style=flat-square&logo=html5&logoColor=c4b5fd) ![CSS3](https://img.shields.io/badge/CSS3-2a1b4a?style=flat-square&logo=css3&logoColor=c4b5fd) ![jQuery](https://img.shields.io/badge/jQuery-2a1b4a?style=flat-square&logo=jquery&logoColor=c4b5fd) ![React](https://img.shields.io/badge/React-2a1b4a?style=flat-square&logo=react&logoColor=c4b5fd) ![Flutter](https://img.shields.io/badge/Flutter-2a1b4a?style=flat-square&logo=flutter&logoColor=c4b5fd)
 
 **Databases & Tools**
 
-![Tools](https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,vscode&theme=dark)
+![MySQL](https://img.shields.io/badge/MySQL-2a1b4a?style=flat-square&logo=mysql&logoColor=c4b5fd) ![MongoDB](https://img.shields.io/badge/MongoDB-2a1b4a?style=flat-square&logo=mongodb&logoColor=c4b5fd) ![Firebase](https://img.shields.io/badge/Firebase-2a1b4a?style=flat-square&logo=firebase&logoColor=c4b5fd) ![Git](https://img.shields.io/badge/Git-2a1b4a?style=flat-square&logo=git&logoColor=c4b5fd) ![GitHub](https://img.shields.io/badge/GitHub-2a1b4a?style=flat-square&logo=github&logoColor=c4b5fd) ![VS Code](https://img.shields.io/badge/VS%20Code-2a1b4a?style=flat-square&logo=visualstudiocode&logoColor=c4b5fd)
 
 </div>
 
