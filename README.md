@@ -2,16 +2,16 @@
 
 ![SHASHWATHI B](assets/name.svg)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF3131&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Turning+real-world+problems+into+working+products;Web+%C2%B7+AI+%C2%B7+Flutter+%C2%B7+Python)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF8FAB&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Turning+real-world+problems+into+working+products;Web+%C2%B7+AI+%C2%B7+Flutter+%C2%B7+Python)
 
 <br>
 
-![B.Tech IT](https://img.shields.io/badge/B.Tech-Information%20Technology-ff3131?style=for-the-badge&labelColor=111111)
-![College](https://img.shields.io/badge/Kamaraj%20College%20of%20Engineering%20and%20Technology-2024--2028-ff3131?style=for-the-badge&labelColor=111111)
-![Location](https://img.shields.io/badge/India-%E2%9D%A4%EF%B8%8F-ff3131?style=for-the-badge&labelColor=111111)
+![B.Tech IT](https://img.shields.io/badge/B.Tech-Information%20Technology-ff8fab?style=for-the-badge&labelColor=111111)
+![College](https://img.shields.io/badge/Kamaraj%20College%20of%20Engineering%20and%20Technology-2024--2028-ff8fab?style=for-the-badge&labelColor=111111)
+![Location](https://img.shields.io/badge/India-%E2%9D%A4%EF%B8%8F-ff8fab?style=for-the-badge&labelColor=111111)
 
-![Profile Views](https://komarev.com/ghpvc/?username=shashwathi-guru307&color=ff3131&style=flat-square&label=profile+views)
-![Followers](https://img.shields.io/github/followers/shashwathi-guru307?color=ff3131&style=flat-square&label=followers&labelColor=111111)
+![Profile Views](https://komarev.com/ghpvc/?username=shashwathi-guru307&color=ff8fab&style=flat-square&label=profile+views)
+![Followers](https://img.shields.io/github/followers/shashwathi-guru307?color=ff8fab&style=flat-square&label=followers&labelColor=111111)
 
 </div>
 
@@ -131,11 +131,11 @@ CGPA: **8.0/10** (till 4th semester)
 
 ![GITHUB STATS](assets/stats.svg)
 
-![Stats](https://github-readme-stats.vercel.app/api?username=shashwathi-guru307&show_icons=true&theme=dark&hide_border=true&title_color=ff3131&icon_color=ff3131&text_color=ffffff&bg_color=050505)
+![Stats](https://github-readme-stats.vercel.app/api?username=shashwathi-guru307&show_icons=true&theme=dark&hide_border=true&title_color=38bdf8&icon_color=ff8fab&text_color=ffffff&bg_color=07111f)
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=shashwathi-guru307&theme=dark&hide_border=true&background=050505&ring=ff3131&fire=ff3131&currStreakLabel=ff3131)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=shashwathi-guru307&theme=dark&hide_border=true&background=07111f&ring=38bdf8&fire=ff8fab&currStreakLabel=ff8fab)
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shashwathi-guru307&layout=compact&theme=dark&hide_border=true&title_color=ff3131&text_color=ffffff&bg_color=050505)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shashwathi-guru307&layout=compact&theme=dark&hide_border=true&title_color=38bdf8&text_color=ffffff&bg_color=07111f)
 
 </div>
 
@@ -145,9 +145,9 @@ CGPA: **8.0/10** (till 4th semester)
 
 ![LET'S CONNECT](assets/connect.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shashwathi--balaguru-ff3131?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111)](https://www.linkedin.com/in/shashwathi-balaguru)
-[![Email](https://img.shields.io/badge/Email-shashwathibalaguru%40gmail.com-ff3131?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111)](mailto:shashwathibalaguru@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-shashwathi--guru307-ff3131?style=for-the-badge&logo=github&logoColor=white&labelColor=111111)](https://github.com/shashwathi-guru307)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shashwathi--balaguru-ff8fab?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111)](https://www.linkedin.com/in/shashwathi-balaguru)
+[![Email](https://img.shields.io/badge/Email-shashwathibalaguru%40gmail.com-ff8fab?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111)](mailto:shashwathibalaguru@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-shashwathi--guru307-ff8fab?style=for-the-badge&logo=github&logoColor=white&labelColor=111111)](https://github.com/shashwathi-guru307)
 
 <br>
 
