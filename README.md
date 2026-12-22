@@ -1,8 +1,8 @@
 <div align="center">
 
-![SHASHWATHI B](assets/sky-name-v3.svg)
+![SHASHWATHI B](assets/sky-name-v4.svg)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Turning+real-world+problems+into+working+products;Web+%C2%B7+AI+%C2%B7+Flutter+%C2%B7+Python)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Learning+Java+and+building+with+AI+technology;Java+%C2%B7+AI+Technology+%C2%B7+Web+Development)
 
 <br>
 
@@ -19,14 +19,15 @@
 
 <div align="center">
 
-![ABOUT ME](assets/sky-about-v3.svg)
+![ABOUT ME](assets/sky-about-v4.svg)
 
 </div>
 
 Dedicated **Information Technology student** with practical exposure through internships and academic projects. Recognized for an analytical approach, adaptability, and a strong commitment to continuous learning.
 
-- ❤️ Currently exploring **web development, AI, and Python**
-- ❤️ Building responsive, user-centric applications with real-world features
+- ❤️ Currently learning **Java** and exploring **AI technology**
+- ❤️ I use AI tools and AI-powered features in my projects
+- ❤️ Building responsive, user-centric web applications with real-world features
 - ❤️ Interested in collaborative development teams and innovative solutions
 - ❤️ HCL Campus Ambassador
 
@@ -34,7 +35,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![INTERNSHIP EXPERIENCE](assets/sky-experience-v3.svg)
+![INTERNSHIP EXPERIENCE](assets/sky-experience-v4.svg)
 
 </div>
 
@@ -55,7 +56,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![FEATURED PROJECTS](assets/sky-projects-v3.svg)
+![FEATURED PROJECTS](assets/sky-projects-v4.svg)
 
 </div>
 
@@ -73,11 +74,11 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![TECH STACK](assets/sky-stack-v3.svg)
+![TECH STACK](assets/sky-stack-v4.svg)
 
 **Languages**
 
-![Languages](https://skillicons.dev/icons?i=java,c,php,js,py&theme=dark)
+![Languages](https://skillicons.dev/icons?i=java,c,php,js&theme=dark)
 
 **Web & Mobile**
 
@@ -93,7 +94,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![EDUCATION](assets/sky-education-v3.svg)
+![EDUCATION](assets/sky-education-v4.svg)
 
 </div>
 
@@ -108,7 +109,7 @@ CGPA: **8.0/10** (till 4th semester)
 
 <div align="center">
 
-![CERTIFICATIONS](assets/sky-certifications-v3.svg)
+![CERTIFICATIONS](assets/sky-certifications-v4.svg)
 
 </div>
 
@@ -129,7 +130,7 @@ CGPA: **8.0/10** (till 4th semester)
 
 <div align="center">
 
-![GITHUB STATS](assets/sky-stats-v3.svg)
+![GITHUB STATS](assets/sky-stats-v4.svg)
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=shashwathi-guru307&show_icons=true&theme=dark&hide_border=true&title_color=38bdf8&icon_color=ff8fab&text_color=ffffff&bg_color=07111f)
 
@@ -143,7 +144,7 @@ CGPA: **8.0/10** (till 4th semester)
 
 <div align="center">
 
-![LET'S CONNECT](assets/sky-connect-v3.svg)
+![LET'S CONNECT](assets/sky-connect-v4.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shashwathi--balaguru-ff8fab?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111)](https://www.linkedin.com/in/shashwathi-balaguru)
 [![Email](https://img.shields.io/badge/Email-shashwathibalaguru%40gmail.com-ff8fab?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111)](mailto:shashwathibalaguru@gmail.com)
