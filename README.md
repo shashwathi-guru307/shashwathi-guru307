@@ -136,6 +136,12 @@ CGPA: **8.0/10** (till 4th semester)
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=shashwathi-guru307&theme=dark&hide_border=true&background=07111f&ring=38bdf8&fire=ff8fab&currStreakLabel=ff8fab)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shashwathi-guru307/shashwathi-guru307/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shashwathi-guru307/shashwathi-guru307/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/shashwathi-guru307/shashwathi-guru307/output/github-contribution-grid-snake.svg">
+</picture>
+
 ![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shashwathi-guru307&layout=compact&theme=dark&hide_border=true&title_color=38bdf8&text_color=ffffff&bg_color=07111f)
 
 </div>
