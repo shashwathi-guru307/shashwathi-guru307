@@ -1,8 +1,8 @@
 <div align="center">
 
-![SHASHWATHI B](assets/name.svg)
+![SHASHWATHI B](assets/sky-name-v3.svg)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF8FAB&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Turning+real-world+problems+into+working+products;Web+%C2%B7+AI+%C2%B7+Flutter+%C2%B7+Python)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Information+Technology+Student;Turning+real-world+problems+into+working+products;Web+%C2%B7+AI+%C2%B7+Flutter+%C2%B7+Python)
 
 <br>
 
@@ -19,7 +19,7 @@
 
 <div align="center">
 
-![ABOUT ME](assets/about.svg)
+![ABOUT ME](assets/sky-about-v3.svg)
 
 </div>
 
@@ -34,7 +34,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![INTERNSHIP EXPERIENCE](assets/experience.svg)
+![INTERNSHIP EXPERIENCE](assets/sky-experience-v3.svg)
 
 </div>
 
@@ -55,7 +55,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![FEATURED PROJECTS](assets/projects.svg)
+![FEATURED PROJECTS](assets/sky-projects-v3.svg)
 
 </div>
 
@@ -73,7 +73,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![TECH STACK](assets/stack.svg)
+![TECH STACK](assets/sky-stack-v3.svg)
 
 **Languages**
 
@@ -93,7 +93,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 <div align="center">
 
-![EDUCATION](assets/education.svg)
+![EDUCATION](assets/sky-education-v3.svg)
 
 </div>
 
@@ -108,7 +108,7 @@ CGPA: **8.0/10** (till 4th semester)
 
 <div align="center">
 
-![CERTIFICATIONS](assets/certifications.svg)
+![CERTIFICATIONS](assets/sky-certifications-v3.svg)
 
 </div>
 
@@ -129,7 +129,7 @@ CGPA: **8.0/10** (till 4th semester)
 
 <div align="center">
 
-![GITHUB STATS](assets/stats.svg)
+![GITHUB STATS](assets/sky-stats-v3.svg)
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=shashwathi-guru307&show_icons=true&theme=dark&hide_border=true&title_color=38bdf8&icon_color=ff8fab&text_color=ffffff&bg_color=07111f)
 
@@ -143,7 +143,7 @@ CGPA: **8.0/10** (till 4th semester)
 
 <div align="center">
 
-![LET'S CONNECT](assets/connect.svg)
+![LET'S CONNECT](assets/sky-connect-v3.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shashwathi--balaguru-ff8fab?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111)](https://www.linkedin.com/in/shashwathi-balaguru)
 [![Email](https://img.shields.io/badge/Email-shashwathibalaguru%40gmail.com-ff8fab?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111)](mailto:shashwathibalaguru@gmail.com)
