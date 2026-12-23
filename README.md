@@ -65,7 +65,7 @@ Dedicated **Information Technology student** with practical exposure through int
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**ClientPilot AI**](https://github.com/shashwathi-guru307/ClientPilot-AI) | Agentic customer operations platform — AI agents classify, investigate and resolve complaints with policy RAG and human approvals | FastAPI · React · Gemini |
+| [**ClientPilot AI**](https://github.com/shashwathi-guru307/ClientPilot-AI) | Agentic customer operations platform — AI agents classify, investigate and resolve complaints with policy RAG and human approvals | FastAPI · React · Gemini · [Live Demo](https://clientpilot-ai-six.vercel.app) |
 | [**Daily Prep PWA**](https://github.com/shashwathi-guru307/daily-prep-pwa) | Installable 84-day TCS NQT & HCL prep planner with daily score, weekly progress, charts, Google sign-in and cloud saving | PWA · Firebase |
 | [**Expense Tracker**](https://github.com/shashwathi-guru307/Expense-Tracker) | Budget and transaction tracking app with real-time sync and secure login | Flutter · Firebase |
 | [**Student Management System**](https://github.com/shashwathi-guru307/Student-Management-System-) | Full-stack student records app with profile creation, updates, search and CRUD operations | Full-stack · Database |
